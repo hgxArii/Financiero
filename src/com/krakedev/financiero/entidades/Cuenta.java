@@ -42,7 +42,7 @@ public class Cuenta {
         return propietario;
     }
 
-    
+     
     public void setPropietario(Cliente propietario) {
         this.propietario = propietario;
     }
